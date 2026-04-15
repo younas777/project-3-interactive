@@ -1,0 +1,56 @@
+body{
+    background: #222;
+    color: white;
+    text-align: center;
+    font-family: arial;
+}
+
+.card{
+    margin-top: 50px;
+    padding: 20px;
+    border: 1px solid white;
+    display: inline-block;
+    transition: 0.3s;
+    border-radius: 20px;
+    box-shadow: 1px 2px 40px;
+    background: #3e3737;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+button{
+    padding: 20px;
+    border: none;
+    background: rgb(241, 198, 7);
+    color: rgb(0, 0, 0);
+    transition: 0.3s;
+    font-size: 20px;
+    
+}
+button:hover{
+    transform: scale(1.1);
+    background-color: rgb(0, 229, 254);
+    border-radius: 20px;
+}
+
+#img{
+    border-radius:15%;
+    padding: 40px;
+    transition: 0.3s;
+}
+#img:hover{
+    transform: scale(1.05);
+    border-radius: none;
+}
+#text{
+    font-size: 30px;
+    text-shadow: 0px 0px 20px solid black;
+    color: rgb(255, 208, 0);
+    transition: 0.3s;
+}
+#text:hover{
+    transform: scale(1.1);
+    color: rgb(43, 181, 227);
+}
